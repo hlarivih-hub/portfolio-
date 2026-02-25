@@ -1,0 +1,36 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+
+body {
+background-color: blanchedalmond;
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: black;
+}
+
+header {
+margin: 20px;
+padding: 10px;
+border: 2px solid #fc7bfc;;
+}
+
+.titulo{ 
+color: darkmagenta;
+text-transform: uppercase ;
+}
+
+nav{
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
